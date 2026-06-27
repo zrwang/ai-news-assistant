@@ -1,0 +1,19 @@
+# personal config — never commit to a public repo (use config.example.json)
+config.json
+
+# runtime artifacts
+items.json
+records.json
+run.log
+__pycache__/
+*.pyc
+
+# scratch from build
+rl.json
+rl.err
+base_create.json
+fields.json
+qbitai.xml
+infoq.xml
+36kr.xml
+sspai.xml

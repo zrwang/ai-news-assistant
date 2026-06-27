@@ -1,0 +1,20 @@
+{
+  "owner": "YOUR_NAME",
+  "persona": "你的身份，如：手术机器人公司 CTO&COO",
+  "focus": "你只关心的方向，越具体越好。如：①医疗/手术机器人前沿技术+可迁移具身核心（灵巧操作·触觉力控·主从遥操·术中导航·World Model/VLA）；②机器人·具身·硬科技的大额融资/估值/IPO/并购。其余一律淘汰",
+  "base_token": "YOUR_BITABLE_BASE_TOKEN",
+  "table_id": "YOUR_TABLE_ID",
+  "base_url": "https://YOUR_TENANT.feishu.cn/base/YOUR_BITABLE_BASE_TOKEN",
+  "push_open_id": "ou_xxxxxxxxxxxxxxxx",
+  "push_identity": "bot",
+  "daily_time": "09:00",
+  "weekly_trend_time": "Fri 17:30",
+  "dm_star_threshold": 4,
+  "fields_order": ["主题", "日期", "一句话摘要", "主线", "来源", "来源链接", "价值标签", "重要度"],
+  "feeds_domestic": {
+    "量子位": "https://www.qbitai.com/feed",
+    "InfoQ": "https://www.infoq.cn/feed",
+    "36氪": "https://36kr.com/feed",
+    "少数派": "https://sspai.com/feed"
+  }
+}
