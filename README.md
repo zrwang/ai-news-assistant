@@ -17,7 +17,7 @@
 
 ## 安装
 ```bash
-git clone <REPO_URL> ~/.claude/skills/ai-news-assistant
+git clone https://github.com/zrwang/ai-news-assistant.git ~/.claude/skills/ai-news-assistant
 cd ~/.claude/skills/ai-news-assistant
 lark-cli auth login                 # 授权 user 身份
 cp config.example.json config.json  # 若仓库未自带，填入你的 base/表/推送对象/口径

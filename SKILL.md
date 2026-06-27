@@ -29,7 +29,7 @@ description: 专属AI资讯助手——多源抓取、按主人画像精选、�
 ## 安装与配置（新机器 / VPS）
 ```bash
 # 1. 克隆到 Claude Code 的 skills 目录
-git clone <REPO_URL> ~/.claude/skills/ai-news-assistant
+git clone https://github.com/zrwang/ai-news-assistant.git ~/.claude/skills/ai-news-assistant
 cd ~/.claude/skills/ai-news-assistant
 
 # 2. 安装 lark-cli 并登录（按提示授权 user 身份）
